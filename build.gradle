@@ -1,0 +1,18 @@
+plugins {
+    id 'java'
+}
+
+version = '1.0.0'
+
+processResources {
+    inputs.property('version', project.version)
+    filesMatching('fabric.mod.json') {
+        expand(version: project.version)
+    }
+}
+
+jar {
+    from('LICENSE.txt') {
+        rename { 'LICENSE_ricord-audio-lib.txt' }
+    }
+}

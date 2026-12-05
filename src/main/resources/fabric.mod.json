@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "ricord_audio_lib",
+  "version": "${version}",
+  "name": "Ricord Rail Express Audio Library",
+  "description": "Audio resources for Ricord Rail Express.",
+  "contact": {
+    "sources": "https://github.com/HuaJiY/RicordRailExpressAudioLib"
+  },
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "1.21.1"
+  }
+}
